@@ -188,6 +188,11 @@ The future of coding is here - AI assistants that understand context, generate c
   - Multiple roles
   - Conversation history
 
+- [OpenPaw](https://github.com/daxaur/openpaw) - Open-source CLI that turns Claude Code into a personal assistant.
+  - 38 skills: email, calendar, Spotify, Slack, smart home, GitHub
+  - Just run npx pawmode
+  - No daemon, no cloud, MIT licensed
+
 ### Browser Extensions
 
 - [Warp AI](https://www.warp.dev/) - AI-powered terminal.
